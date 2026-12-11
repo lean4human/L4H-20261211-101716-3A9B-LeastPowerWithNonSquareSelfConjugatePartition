@@ -24,6 +24,30 @@
           "value": "本题寻求行长和列长均为底数的幂的非正方形自共轭分拆的锐利大小下界。肯定答案将确定每个底数的这类分拆最早出现在哪一次幂。"
         }
       },
+      "review": {
+        "boundary_cases": "The base two is included. The zeroth power has area one and its sole Ferrers diagram is square. At zero and at the base itself the rectangle index is included. Ties at the minimum are allowed.",
+        "correspondence": {
+          "conclusion": "The specified diagram exists with the required shape, is eligible at the exponent one more than the base, and gives a lower bound for the exponent of each eligible diagram. Equality is allowed and no uniqueness is requested.",
+          "correspondence": "Natural numbers represent the source integers after applying their lower bounds. Cell count represents the partitioned integer. Every eligible diagram has the same base as the constructed one, and strictly increasing powers make exponent comparison equivalent to cell-count comparison.",
+          "definitions": "A conjugate base-ary partition has positive row and column lengths that are nonnegative powers of the base. Self-conjugacy is equality under transpose. A square diagram is the complete upper-left square. Raise repeats each row by a factor of the base, and migration multiplies the length of one largest row by the base.",
+          "hypotheses": "The base is an arbitrary integer at least two, the candidate exponent is a nonnegative integer, and the candidate diagram has power size, is self-conjugate, has the prescribed row and column lengths, and is geometrically non-square.",
+          "reviewer": "site-review-VpgpajwNqzbtXoIAw_u4ZmmCZbKgTviMOTEzqUIZnts",
+          "scope": "The target follows Question Five dot Thirteen in its Section Five context. It compares all powers for every admissible base. Questions Five dot Twelve and Five dot Fourteen each specify different parity conditions and are separate entries.",
+          "source_statement": "Dietz, Flowers, and Lockard separately ask in Question Five dot Thirteen whether iteration of raise followed by migration, once per unit of the base, generates a least-size non-square diagram of power size in the self-conjugate class. The first paragraph of Section Five and the conclusion explicitly delimit that class."
+        },
+        "dependencies": "The target imports Mathlib and explicitly states the comparison predicates. The journal definitions and the results on the specified construction justify the source correspondence. The fixed Trureturing result covers the neighboring even-base question.",
+        "domains": "The base, power exponents, square side, and zero-based cell coordinates are natural numbers. Row and column tests apply only to strictly positive lengths. A finite Young diagram encodes a Ferrers diagram.",
+        "evidence": {
+          "audit_sha256": "dc06342bc463f9feb40d31b2bdabf57858dd19f34e3d36f25a618edb2284b345",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ddd56058d3ee5931944bebe4e64d8211cd6ac02eb003809da32bc52c739c220f"
+        },
+        "nonvacuity": "The original article supplies the candidate diagram for each admissible base. Its construction is named in the question, and the Lean target separately requires its existence and eligibility before asserting the lower bound.",
+        "preparer": "site-publication-7e99efe2bd0dde34a9fecdee19eea21051218a7c",
+        "reviewer": "site-review-VpgpajwNqzbtXoIAw_u4ZmmCZbKgTviMOTEzqUIZnts",
+        "source_sha256": "66561c8b7acc3d142428059b5f407ff9c52679f005eefc9c8cf1e489ff6d0544",
+        "target_digest": "55247ef2b0a0f3e339f39c3bd5bb824aa2da210523af7e3ab81461782dc04b02"
+      },
       "source": {
         "authors": [
           "Geoffrey D. Dietz",
@@ -36,7 +60,7 @@
         "revision": "7e99efe2bd0dde34a9fecdee19eea21051218a7c",
         "sha256": "66561c8b7acc3d142428059b5f407ff9c52679f005eefc9c8cf1e489ff6d0544"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "55247ef2b0a0f3e339f39c3bd5bb824aa2da210523af7e3ab81461782dc04b02"
     }
   }
