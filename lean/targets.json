@@ -9,5 +9,35 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-101716-3A9B-LeastPowerWithNonSquareSelfConjugatePartition",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Fix a base $m\\ge 2$. Starting with the one-cell Ferrers diagram, apply $R$ and then $M$, and repeat this pair of operations $m$ times. The resulting diagram $D_m=(MR)^m(1)$ is a non-square self-conjugate CMP with $m^{m+1}$ cells, as shown in the paper.\n\nDoes $D_m$ always attain the least size among non-square self-conjugate CMPs whose size is a power of $m$? In full, for every integer $m\\ge 2$, every nonnegative integer $e$, and every non-square self-conjugate CMP of $m^e$, must $m^{m+1}\\le m^e$ hold?",
+          "title": "Does the alternating construction attain the least power with a non-square self-conjugate partition?",
+          "value": "The question asks for a sharp size bound for non-square self-conjugate partitions with power-sized rows and columns. A positive answer would identify the first power at which they occur for every base."
+        },
+        "zh": {
+          "statement": "固定底数 $m\\ge 2$。从单格 Ferrers 图出发，先施行 $R$，再施行 $M$，把这对操作重复 $m$ 次。原文证明，所得图形 $D_m=(MR)^m(1)$ 是一个有 $m^{m+1}$ 个格子的非正方形自共轭 CMP。\n\n在格子总数为 $m$ 的幂的所有非正方形自共轭 CMP 中，$D_m$ 是否总能达到最小值？也就是说，对每个整数 $m\\ge 2$、每个非负整数 $e$ 及 $m^e$ 的每一种非正方形自共轭 CMP，是否必有 $m^{m+1}\\le m^e$？",
+          "title": "交替构造是否总能得到具有非正方形自共轭分拆的最小幂？",
+          "value": "本题寻求行长和列长均为底数的幂的非正方形自共轭分拆的锐利大小下界。肯定答案将确定每个底数的这类分拆最早出现在哪一次幂。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Geoffrey D. Dietz",
+          "Timothy B. Flowers",
+          "Shannon R. Lockard"
+        ],
+        "locator": "Section Five, Question Five dot Thirteen, printed page 404, publisher PDF page 20",
+        "path": "README.md",
+        "prior_credit": "Dietz, Flowers, and Lockard pose the minimality question. At the start of Section Five they credit Flowers and Lockard, Lemma Four dot Two, for the construction in the question. The journal article establishes the construction's size in Example Three dot Twelve and records it again in the first item of Discussion Five dot Eleven.",
+        "revision": "7e99efe2bd0dde34a9fecdee19eea21051218a7c",
+        "sha256": "66561c8b7acc3d142428059b5f407ff9c52679f005eefc9c8cf1e489ff6d0544"
+      },
+      "state": "preparing",
+      "target_digest": "55247ef2b0a0f3e339f39c3bd5bb824aa2da210523af7e3ab81461782dc04b02"
+    }
+  }
 }
