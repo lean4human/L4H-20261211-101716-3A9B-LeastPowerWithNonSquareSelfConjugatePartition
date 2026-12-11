@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The least allowed base is two, and the candidate exponent may be zero.",
+      "clause": "base-domain",
+      "conclusion": "The same base is shared by the witness and by every diagram in the universal comparison.",
+      "definitions": "Natural numbers above one are exactly the integers allowed as bases by the source.",
+      "dependencies": "The introduction on printed page 387 explicitly states the integer base range used in Section Five.",
+      "hypotheses": "The implication uses only the lower bound on the base and contains no evenness or oddness premise.",
+      "nonvacuity": "The admissible domain includes two and the original construction supplies a diagram for every allowed base.",
+      "quantifiers": "The outer quantifier ranges over every natural base at least two, with an unrestricted natural candidate exponent later in the target.",
+      "scope_and_credit": "The universal base domain belongs to Dietz, Flowers, and Lockard in Question Five dot Thirteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A positive length of one is admitted by exponent zero. Unoccupied rows and columns impose no condition.",
+      "clause": "power-sized-rows-and-columns",
+      "conclusion": "The two conjuncts state exactly the row and column conditions for a conjugate base-ary partition.",
+      "definitions": "Definition One dot One requires both the original partition and its transpose to be base-ary.",
+      "dependencies": "The transpose of a Young diagram exchanges rows and columns, matching conjugation of Ferrers diagrams.",
+      "hypotheses": "Only positive row and column lengths count as parts. Both tests use the same base.",
+      "nonvacuity": "The single-cell diagram satisfies both length predicates, and the specified witness also satisfies them.",
+      "quantifiers": "Each positive row and each positive column independently admits a natural exponent for its own length.",
+      "scope_and_credit": "The 2026 article repeats the conjugate base-ary partition definition of Flowers and Lockard.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Both square and non-square diagrams can be self-conjugate. A separate conjunct excludes the squares.",
+      "clause": "self-conjugacy",
+      "conclusion": "The equality tests the given diagram itself and rules out a distinct conjugate partner.",
+      "definitions": "Reflection in the main diagonal of a Ferrers diagram is exactly the transpose used in the target.",
+      "dependencies": "Definition One dot One identifies conjugation and Corollary Two dot Thirteen establishes self-conjugacy of the construction.",
+      "hypotheses": "Self-conjugacy is required together with the row and column conditions and geometric non-squareness.",
+      "nonvacuity": "The specified alternating sequence has palindromic block exponents and produces a self-conjugate diagram.",
+      "quantifiers": "Each diagram satisfying the comparison predicate must equal its own transpose, including the constructed witness.",
+      "scope_and_credit": "Section Five opens with an explicit self-conjugacy restriction and the conclusion reiterates it for the end-of-section questions.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A side of zero describes the empty square and positive power size already excludes it. A side of one describes the unit square.",
+      "clause": "geometric-non-squareness",
+      "conclusion": "The negated existence of a side length is the non-square condition on the witness and every competitor.",
+      "definitions": "The positive square predicate means the filled upper-left square, with both coordinates strictly below the same side.",
+      "dependencies": "Section Five identifies full square diagrams through equal counts of raise and migration with all raising applied last.",
+      "hypotheses": "Eligibility negates geometric squareness independently of the exponent and its parity.",
+      "nonvacuity": "Discussion Five dot Eleven supplies a non-square self-conjugate diagram of power size for every admissible base.",
+      "quantifiers": "A diagram is excluded if some natural side length characterizes membership for every pair of natural coordinates.",
+      "scope_and_credit": "The exclusion belongs to Question Five dot Thirteen and concerns the Ferrers shape itself.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The first rectangle has height one and the last has width one. Inclusive bounds keep both arms of the construction.",
+      "clause": "alternating-witness-cells",
+      "conclusion": "Each raise shifts the rectangle height bounds up by one power. Migration extends the top row, supplying the next height-one rectangle. This is the cell description of the prescribed iteration.",
+      "definitions": "Raise multiplies each row multiplicity by the base. Migration replaces one largest row by one whose length is multiplied by the base.",
+      "dependencies": "Definition Two dot One gives the two operators, Example Two dot Five fixes their order, and Theorem Two dot Seven identifies the starting diagram.",
+      "hypotheses": "The iteration starts at the unit diagram and performs raise before migration in each pair, for as many pairs as the base.",
+      "nonvacuity": "The unit diagram supplies the initial rectangle. The journal records the completed alternating diagram for every base at least two.",
+      "quantifiers": "For every coordinate pair, membership means that some rectangle index between zero and the base inclusive covers the cell.",
+      "scope_and_credit": "The journal credits the construction to Flowers and Lockard and Question Five dot Thirteen asks for its optimality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "For the base two the prescribed diagram has row lengths four, two, one, and one, giving eight cells.",
+      "clause": "attainment-at-base-plus-one",
+      "conclusion": "The clause requires actual attainment by that diagram, with cell count equal to the base raised to the base plus one.",
+      "definitions": "Eligibility includes its cell count as a power of the base, self-conjugacy, the two length conditions, and non-squareness.",
+      "dependencies": "The opening of Section Five cites Corollary Two dot Thirteen for symmetry and Example Three dot Twelve for the cell count.",
+      "hypotheses": "The witness is the prescribed alternating construction and the exponent is one more than the base.",
+      "nonvacuity": "The published construction supplies an eligible witness at this exponent for each admissible base.",
+      "quantifiers": "For every admissible base, the same diagram whose cells are specified by the rectangle rule must satisfy eligibility.",
+      "scope_and_credit": "Flowers and Lockard supplied the construction. The 2026 article credits it and records the size and non-square shape.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Equality is allowed, and the zeroth power is tested by the same predicate as all positive powers.",
+      "clause": "universal-sharp-lower-bound",
+      "conclusion": "The exponent of each competitor is at least the base plus one. Strict increase of powers gives the identical ordering of sizes.",
+      "definitions": "Eligibility of the competitor includes cell count equal to the corresponding power of that same base.",
+      "dependencies": "The equivalence between comparing sizes and comparing exponents follows from the base being at least two.",
+      "hypotheses": "The direction from eligibility to the bound uses self-conjugacy, the length conditions, and geometric non-squareness, with no parity assumptions.",
+      "nonvacuity": "The preceding existential clause gives a competitor at the bound, so the universal statement is a minimum claim.",
+      "quantifiers": "After fixing an arbitrary allowed base, the conclusion ranges over every natural exponent and every eligible Young diagram.",
+      "scope_and_credit": "This is the independent Question Five dot Thirteen. The even-base odd-exponent result for Question Five dot Twelve does not supply this bound in general.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ddd56058d3ee5931944bebe4e64d8211cd6ac02eb003809da32bc52c739c220f",
+  "repository": "lean4human/L4H-20261211-101716-3A9B-LeastPowerWithNonSquareSelfConjugatePartition",
+  "reviewer_operation": "site-review-VpgpajwNqzbtXoIAw_u4ZmmCZbKgTviMOTEzqUIZnts",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The original query in Question Five dot Thirteen, the opening of Section Five, Discussion Five dot Eleven, and the conclusion identify the exact scope of the smallest-size question. The clauses account for every substantive condition of the frozen manuscript, including the base and exponent domains, both positive length tests, reflection symmetry, geometric non-squareness, the specified alternating construction, its attainment, and comparison with all eligible diagrams. The source asks for the minimum and allows ties. The neighboring separately numbered questions are outside this target.",
+  "source_digest": "66561c8b7acc3d142428059b5f407ff9c52679f005eefc9c8cf1e489ff6d0544",
+  "target_id": "proposition"
+}
